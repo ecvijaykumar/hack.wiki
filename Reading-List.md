@@ -7,3 +7,5 @@
 [TypeScript](https://basarat.gitbooks.io/typescript/)
 
 [React Native](https://www.gitbook.com/book/unbug/react-native-training/details)
+
+[react training](https://rangle-io.gitbooks.io/react-training)
