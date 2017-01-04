@@ -41,3 +41,13 @@ let actions = (dispatch) => {
   return bindActionCreators({ ...postActions, ...userActions}, dispatch);
 }
 In this example we create a new object containing all values from postActions and userActions in one line.
+
+# Currying
+`const sum = function(a) {`
+  `return function(b) {`
+    `return a + b`
+  `}`
+`}`
+
+`sum(3)(4)`
+  `// returns 7`
