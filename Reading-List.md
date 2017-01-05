@@ -8,6 +8,8 @@
 
 [React Native](https://www.gitbook.com/book/unbug/react-native-training/details)
 
+[React Cool Stuff](https://github.com/brillout/awesome-react-components)
+
 [react training](https://rangle-io.gitbooks.io/react-training)
 
 [Slate](https://docs.slatejs.org/reference/utils/utils.html)
